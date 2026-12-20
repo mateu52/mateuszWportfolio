@@ -5,14 +5,38 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Mateusz Walter – student informatyki, programista C#</title>
   <meta name="description" content="Portfolio Mateusza Waltera: student informatyki ze specjalizacją programowanie, piszący głównie w C#.">
-  <meta name="theme-color" content="#e8eaec">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#e8eaec" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0e1318" media="(prefers-color-scheme: dark)">
+  <link rel="canonical" href="https://mateu52.github.io/mateuszWportfolio/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://mateu52.github.io/mateuszWportfolio/">
   <meta property="og:title" content="Mateusz Walter – portfolio">
   <meta property="og:description" content="Student informatyki, programista C#.">
-  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://mateu52.github.io/mateuszWportfolio/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Mateusz Walter, student informatyki i programista C#">
+  <meta property="og:locale" content="pl_PL">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preload" href="fonts/bricolage-grotesque-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Mateusz Walter",
+    "url": "https://mateu52.github.io/mateuszWportfolio/",
+    "jobTitle": "Programista C#",
+    "sameAs": ["https://github.com/mateu52"]
+  }
+  </script>
 </head>
 <body>
   <a class="skip" href="#main" data-i18n="skip">Przejdź do treści</a>
@@ -31,18 +55,30 @@
 
   <main id="main">
     <section class="hero" aria-labelledby="imie">
-      <h1 id="imie" class="hero__name">
-        <span>Mateusz</span>
-        <span>Walter</span>
-      </h1>
-      <p class="hero__role" data-i18n="hero_role">Student informatyki i programista C#.</p>
-      <p class="hero__lead" data-i18n="hero_lead">Uczę się budować aplikacje i systemy informatyczne. Na tej stronie zbieram projekty, które zrobiłem.</p>
+      <div class="hero__inner">
+        <h1 id="imie" class="hero__name">
+          <span>Mateusz</span>
+          <span>Walter</span>
+        </h1>
+        <p class="hero__role" data-i18n="hero_role">Student informatyki i programista C#.</p>
+        <p class="hero__lead" data-i18n="hero_lead">Uczę się budować aplikacje i systemy informatyczne. Na tej stronie zbieram projekty, które zrobiłem.</p>
+      </div>
     </section>
 
     <section class="block" id="o-mnie" aria-labelledby="o-mnie-h">
       <h2 id="o-mnie-h" data-i18n="about_h">O mnie</h2>
       <div class="block__body">
-        <p data-i18n="about_p1">Studiuję informatykę na specjalizacji programowanie. Najlepiej czuję się w C#, w którym piszę większość swoich projektów.</p>
+        <p data-i18n="about_p1">Programuję głównie w C#. Studia łączę z pracą zawodową, dlatego zajęcia na uczelni mam w weekendy.</p>
+        <dl class="facts">
+          <div>
+            <dt data-i18n="fact_study_k">Studia</dt>
+            <dd data-i18n="fact_study_v">Informatyka, specjalizacja programowanie. WSB Merito, studia zaoczne, 5. semestr.</dd>
+          </div>
+          <div>
+            <dt data-i18n="fact_work_k">Praca</dt>
+            <dd data-i18n="fact_work_v">Magazyn sklepu internetowego.</dd>
+          </div>
+        </dl>
       </div>
     </section>
 

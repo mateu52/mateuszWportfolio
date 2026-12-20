@@ -41,13 +41,31 @@
   --muted: #475059;
   --line: #aab1b9;
   --rack: #1b3fb8;
+  --upright: #1b3fb8;
+  --link: #1b3fb8;
   --beam: #ee6a1f;
+  --on-rack: #f1f3f5;
+  --on-rack-muted: #cbd5f7;
 
   --post: 10px;
   --page: min(72rem, 100% - 2.5rem);
 
   --display: "Bricolage Grotesque", "Arial Narrow", Arial, sans-serif;
   --text: "Source Serif 4", Georgia, "Times New Roman", serif;
+}
+
+/* Ciemny motyw według ustawień systemu */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --floor: #0e1318;
+    --paper: #151b21;
+    --ink: #e9ecef;
+    --muted: #a3adb7;
+    --line: #3b4650;
+    --upright: #4a6ff0;
+    --link: #8fa8ff;
+    --beam: #ff7a30;
+  }
 }
 
 *,
@@ -59,6 +77,7 @@
 html {
   background: var(--floor);
   color: var(--ink);
+  color-scheme: light dark;
   font-family: var(--text);
   font-size: 100%;
   -webkit-text-size-adjust: 100%;
@@ -78,12 +97,22 @@ p {
   margin: 0;
 }
 
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}
+
+p {
+  text-wrap: pretty;
+}
+
 a {
-  color: var(--rack);
+  color: var(--link);
 }
 
 :focus-visible {
-  outline: 3px solid var(--rack);
+  outline: 3px solid var(--link);
   outline-offset: 3px;
 }
 
@@ -131,7 +160,7 @@ a {
 }
 
 .top__nav a:hover {
-  border-bottom-color: var(--rack);
+  border-bottom-color: var(--link);
 }
 
 .lang {
@@ -157,11 +186,18 @@ a {
   color: var(--floor);
 }
 
-/* Hero */
+/* Hero: niebieski słupek regału na całą szerokość, pomarańczowa belka na dole */
 .hero {
+  margin-top: 0.5rem;
+  padding-block: clamp(2.5rem, 7vw, 5rem) clamp(2.5rem, 7vw, 4.5rem);
+  background: var(--rack);
+  color: var(--on-rack);
+  border-bottom: 14px solid var(--beam);
+}
+
+.hero__inner {
   width: var(--page);
   margin-inline: auto;
-  padding-block: clamp(2.5rem, 8vw, 6rem) clamp(3rem, 8vw, 6rem);
 }
 
 .hero__name {
@@ -174,6 +210,8 @@ a {
   line-height: 0.86;
   letter-spacing: -0.035em;
   margin-left: -0.04em;
+  /* Szerokość liter reaguje na ruch myszy (script.js) */
+  transition: font-stretch 0.25s ease-out;
 }
 
 .hero__role {
@@ -188,7 +226,7 @@ a {
 .hero__lead {
   margin-top: 0.9rem;
   max-width: 34rem;
-  color: var(--muted);
+  color: var(--on-rack-muted);
   font-size: 1.25rem;
 }
 
@@ -222,6 +260,11 @@ a {
   max-width: none;
 }
 
+/* Pod belką hero nie ma osobnej linii */
+.hero + .block {
+  border-top: 0;
+}
+
 @media (min-width: 52rem) {
   .block {
     grid-template-columns: 12rem minmax(0, 1fr);
@@ -231,6 +274,8 @@ a {
 
 .big-link {
   display: inline-block;
+  padding: 0 0.15em;
+  margin-left: -0.15em;
   font-family: var(--display);
   font-weight: 700;
   font-size: clamp(1.5rem, 4vw, 2.25rem);
@@ -238,6 +283,40 @@ a {
   letter-spacing: -0.01em;
   text-decoration-thickness: 3px;
   text-underline-offset: 0.2em;
+}
+
+.big-link:hover {
+  background: var(--link);
+  color: var(--floor);
+  text-decoration-color: transparent;
+}
+
+/* Studia i praca: krótka lista faktów */
+.facts {
+  margin: 0.75rem 0 0;
+  display: grid;
+}
+
+.facts > div {
+  display: grid;
+  gap: 0.15rem 1.5rem;
+  padding-block: 0.9rem;
+  border-top: 1px solid var(--line);
+}
+
+.facts dt {
+  font-family: var(--display);
+  font-weight: 700;
+}
+
+.facts dd {
+  margin: 0;
+}
+
+@media (min-width: 40rem) {
+  .facts > div {
+    grid-template-columns: 6rem minmax(0, 1fr);
+  }
 }
 
 /* Regał na projekty: słupki to niebieskie linie, belki pomarańczowe */
@@ -257,7 +336,7 @@ a {
   flex-direction: column;
   justify-content: flex-end;
   background-image:
-    linear-gradient(var(--rack), var(--rack)),
+    linear-gradient(var(--upright), var(--upright)),
     linear-gradient(var(--beam), var(--beam));
   background-repeat: no-repeat;
   background-position: left top, left bottom;
@@ -266,8 +345,8 @@ a {
 
 .bay:last-child {
   background-image:
-    linear-gradient(var(--rack), var(--rack)),
-    linear-gradient(var(--rack), var(--rack)),
+    linear-gradient(var(--upright), var(--upright)),
+    linear-gradient(var(--upright), var(--upright)),
     linear-gradient(var(--beam), var(--beam));
   background-position: left top, right top, left bottom;
   background-size: var(--post) 100%, var(--post) 100%, 100% var(--post);
@@ -330,8 +409,8 @@ a {
   .bay:last-child {
     min-height: 11rem;
     background-image:
-      linear-gradient(var(--rack), var(--rack)),
-      linear-gradient(var(--rack), var(--rack)),
+      linear-gradient(var(--upright), var(--upright)),
+      linear-gradient(var(--upright), var(--upright)),
       linear-gradient(var(--beam), var(--beam));
     background-position: left top, right top, left bottom;
     background-size: var(--post) 100%, var(--post) 100%, 100% var(--post);
@@ -352,5 +431,9 @@ a {
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+
+  .hero__name {
+    transition: none;
   }
 }

@@ -9,6 +9,16 @@ Statyczna strona w HTML, CSS i JavaScripcie, bez żadnych narzędzi do budowania
 - `script.js` – tłumaczenia PL/EN i przełącznik języka
 - `fonts/` – fonty hostowane lokalnie (licencja SIL OFL)
 
+## Co jest w środku
+
+- Ciemny motyw włącza się sam według ustawień systemu.
+- `og.png` to obrazek podglądu linku w komunikatorach i mediach społecznościowych. Adres strony w `index.html` (tagi `canonical`, `og:url`, `og:image` i dane `ld+json`) trzeba zmienić, jeśli kiedyś podepniesz własną domenę.
+- Szerokość liter imienia w hero zmienia się z ruchem myszy. Przy ustawieniu ograniczonego ruchu w systemie efekt jest wyłączony.
+
+## Co aktualizować
+
+Numer semestru i informacje o pracy są w `index.html` (sekcja „O mnie”) i w `script.js` (klucze `fact_study_v` oraz `fact_work_v`). Zmieniaj je w obu miejscach.
+
 ## Włączenie GitHub Pages
 
 1. Na GitHubie wejdź w **Settings → Pages**.

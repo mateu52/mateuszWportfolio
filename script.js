@@ -14,7 +14,11 @@
       hero_role: "Student informatyki i programista C#.",
       hero_lead: "Uczę się budować aplikacje i systemy informatyczne. Na tej stronie zbieram projekty, które zrobiłem.",
       about_h: "O mnie",
-      about_p1: "Studiuję informatykę na specjalizacji programowanie. Najlepiej czuję się w C#, w którym piszę większość swoich projektów.",
+      about_p1: "Programuję głównie w C#. Studia łączę z pracą zawodową, dlatego zajęcia na uczelni mam w weekendy.",
+      fact_study_k: "Studia",
+      fact_study_v: "Informatyka, specjalizacja programowanie. WSB Merito, studia zaoczne, 5. semestr.",
+      fact_work_k: "Praca",
+      fact_work_v: "Magazyn sklepu internetowego.",
       projects_h: "Projekty",
       projects_intro: "Pierwsze projekty pojawią się tutaj wkrótce.",
       slot_title: "Projekt w przygotowaniu",
@@ -34,7 +38,11 @@
       hero_role: "Computer science student and C# developer.",
       hero_lead: "I'm learning to build applications and information systems. This page collects the projects I've made.",
       about_h: "About",
-      about_p1: "I study computer science, specialising in programming. I'm most at home in C#, which I use for most of my projects.",
+      about_p1: "I program mainly in C#. I combine my studies with a job, so my university classes are on weekends.",
+      fact_study_k: "Studies",
+      fact_study_v: "Computer science, specialising in programming. WSB Merito, part-time (weekend) programme, 5th semester.",
+      fact_work_k: "Work",
+      fact_work_v: "Warehouse of an online store.",
       projects_h: "Projects",
       projects_intro: "The first projects will appear here soon.",
       slot_title: "Project in progress",
@@ -86,7 +94,26 @@
     });
   }
 
+  /* Szerokość liter imienia zmienia się z pozycją myszy. Pomijamy dotyk i ustawienie ograniczonego ruchu. */
+  function widthPlay() {
+    var hero = document.querySelector(".hero");
+    var name = document.querySelector(".hero__name");
+    var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (!hero || !name || reduce) return;
+
+    hero.addEventListener("pointermove", function (e) {
+      if (e.pointerType === "touch") return;
+      var box = hero.getBoundingClientRect();
+      var x = Math.min(1, Math.max(0, (e.clientX - box.left) / box.width));
+      name.style.fontStretch = (75 + x * 25).toFixed(1) + "%";
+    });
+    hero.addEventListener("pointerleave", function () {
+      name.style.fontStretch = "";
+    });
+  }
+
   function init() {
+    widthPlay();
     var current = readSaved() || "pl";
     if (current !== "pl") apply(current);
 
