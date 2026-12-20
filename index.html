@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mateusz Walter – student informatyki, programista C#</title>
+  <meta name="description" content="Portfolio Mateusza Waltera: student informatyki ze specjalizacją programowanie, piszący głównie w C#.">
+  <meta name="theme-color" content="#e8eaec">
+  <meta property="og:title" content="Mateusz Walter – portfolio">
+  <meta property="og:description" content="Student informatyki, programista C#.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/bricolage-grotesque-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="skip">Przejdź do treści</a>
+
+  <header class="top">
+    <nav class="top__nav" aria-label="Główna nawigacja" data-i18n-attr="aria-label:nav_label">
+      <a href="#o-mnie" data-i18n="nav_about">O mnie</a>
+      <a href="#projekty" data-i18n="nav_projects">Projekty</a>
+      <a href="#kontakt" data-i18n="nav_contact">Kontakt</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Język strony" data-i18n-attr="aria-label:lang_label">
+      <button type="button" data-lang="pl" aria-pressed="true">PL</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="imie">
+      <h1 id="imie" class="hero__name">
+        <span>Mateusz</span>
+        <span>Walter</span>
+      </h1>
+      <p class="hero__role" data-i18n="hero_role">Student informatyki i programista C#.</p>
+      <p class="hero__lead" data-i18n="hero_lead">Uczę się budować aplikacje i systemy informatyczne. Na tej stronie zbieram projekty, które zrobiłem.</p>
+    </section>
+
+    <section class="block" id="o-mnie" aria-labelledby="o-mnie-h">
+      <h2 id="o-mnie-h" data-i18n="about_h">O mnie</h2>
+      <div class="block__body">
+        <p data-i18n="about_p1">Studiuję informatykę na specjalizacji programowanie. Najlepiej czuję się w C#, w którym piszę większość swoich projektów.</p>
+      </div>
+    </section>
+
+    <section class="block" id="projekty" aria-labelledby="projekty-h">
+      <h2 id="projekty-h" data-i18n="projects_h">Projekty</h2>
+      <div class="block__body block__body--wide">
+        <p data-i18n="projects_intro">Pierwsze projekty pojawią się tutaj wkrótce.</p>
+
+        <!--
+          Jak dodać projekt: zamień jeden <li class="bay bay--empty"> na <li class="bay"> z kartą projektu.
+          Wzór karty jest w README.md.
+        -->
+        <ul class="rack">
+          <li class="bay bay--empty">
+            <div class="pallet">
+              <h3 data-i18n="slot_title">Projekt w przygotowaniu</h3>
+              <p data-i18n="slot_text">To miejsce zajmie kolejny projekt.</p>
+            </div>
+          </li>
+          <li class="bay bay--empty">
+            <div class="pallet">
+              <h3 data-i18n="slot_title">Projekt w przygotowaniu</h3>
+              <p data-i18n="slot_text">To miejsce zajmie kolejny projekt.</p>
+            </div>
+          </li>
+          <li class="bay bay--empty">
+            <div class="pallet">
+              <h3 data-i18n="slot_title">Projekt w przygotowaniu</h3>
+              <p data-i18n="slot_text">To miejsce zajmie kolejny projekt.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="block" id="kontakt" aria-labelledby="kontakt-h">
+      <h2 id="kontakt-h" data-i18n="contact_h">Kontakt</h2>
+      <div class="block__body">
+        <p data-i18n="contact_p">Mój kod znajdziesz na GitHubie.</p>
+        <p><a class="big-link" href="https://github.com/mateu52" rel="noopener">github.com/mateu52</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>© 2026 Mateusz Walter</p>
+  </footer>
+</body>
+</html>
