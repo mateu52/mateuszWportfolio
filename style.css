@@ -333,7 +333,7 @@ a {
   margin: 1.25rem 0 0;
   padding: 0;
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   border-top: var(--post) solid var(--beam);
 }
 
@@ -351,6 +351,7 @@ a {
   background-size: var(--post) 100%, 100% var(--post);
 }
 
+.bay:nth-child(2n),
 .bay:last-child {
   background-image:
     linear-gradient(var(--upright), var(--upright)),
