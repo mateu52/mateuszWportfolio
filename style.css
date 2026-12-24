@@ -267,7 +267,7 @@ a {
 
 @media (min-width: 52rem) {
   .block {
-    grid-template-columns: 12rem minmax(0, 1fr);
+    grid-template-columns: 15rem minmax(0, 1fr);
     gap: 2.5rem;
   }
 }
@@ -315,8 +315,16 @@ a {
 
 @media (min-width: 40rem) {
   .facts > div {
-    grid-template-columns: 6rem minmax(0, 1fr);
+    grid-template-columns: 8rem minmax(0, 1fr);
   }
+}
+
+.links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.25rem;
 }
 
 /* Regał na projekty: słupki to niebieskie linie, belki pomarańczowe */
@@ -374,6 +382,9 @@ a {
 
 /* Gotowy projekt zastępuje pusty slot (wzór w README.md) */
 .project {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
   padding: 1rem 1.1rem;
   border: 2px solid var(--ink);
   background: var(--paper);
@@ -390,6 +401,21 @@ a {
   margin-top: 0.4rem;
   font-size: 1rem;
   line-height: 1.5;
+}
+
+.project .project__meta {
+  margin-top: 0.1rem;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.project .project__tech {
+  margin-top: auto;
+  padding-top: 0.7rem;
+  font-family: var(--display);
+  font-weight: 600;
+  font-size: 0.95rem;
+  line-height: 1.4;
 }
 
 .project a {

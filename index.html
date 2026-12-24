@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Mateusz Walter – student informatyki, programista C#</title>
-  <meta name="description" content="Portfolio Mateusza Waltera: student informatyki ze specjalizacją programowanie, piszący głównie w C#.">
+  <title>Mateusz Walter – początkujący full-stack developer</title>
+  <meta name="description" content="Portfolio Mateusza Waltera: student informatyki i początkujący full-stack developer (ASP.NET Core, React, SQL).">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#e8eaec" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#0e1318" media="(prefers-color-scheme: dark)">
@@ -13,11 +13,11 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://mateu52.github.io/mateuszWportfolio/">
   <meta property="og:title" content="Mateusz Walter – portfolio">
-  <meta property="og:description" content="Student informatyki, programista C#.">
+  <meta property="og:description" content="Student informatyki i początkujący full-stack developer (ASP.NET Core, React, SQL).">
   <meta property="og:image" content="https://mateu52.github.io/mateuszWportfolio/og.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Mateusz Walter, student informatyki i programista C#">
+  <meta property="og:image:alt" content="Mateusz Walter, student informatyki i full-stack developer">
   <meta property="og:locale" content="pl_PL">
   <meta property="og:locale:alternate" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
@@ -33,8 +33,11 @@
     "@type": "Person",
     "name": "Mateusz Walter",
     "url": "https://mateu52.github.io/mateuszWportfolio/",
-    "jobTitle": "Programista C#",
-    "sameAs": ["https://github.com/mateu52"]
+    "jobTitle": "Początkujący full-stack developer",
+    "sameAs": [
+      "https://github.com/mateu52",
+      "https://www.linkedin.com/in/mateusz-walter-3951471b6"
+    ]
   }
   </script>
 </head>
@@ -60,15 +63,16 @@
           <span>Mateusz</span>
           <span>Walter</span>
         </h1>
-        <p class="hero__role" data-i18n="hero_role">Student informatyki i programista C#.</p>
-        <p class="hero__lead" data-i18n="hero_lead">Uczę się budować aplikacje i systemy informatyczne. Na tej stronie zbieram projekty, które zrobiłem.</p>
+        <p class="hero__role" data-i18n="hero_role">Student informatyki i początkujący full-stack developer.</p>
+        <p class="hero__lead" data-i18n="hero_lead">ASP.NET Core, React i SQL. Szukam stażu, na którym rozwinę się w kierunku backendu lub systemów klasy WMS/ERP.</p>
       </div>
     </section>
 
     <section class="block" id="o-mnie" aria-labelledby="o-mnie-h">
       <h2 id="o-mnie-h" data-i18n="about_h">O mnie</h2>
       <div class="block__body">
-        <p data-i18n="about_p1">Programuję głównie w C#. Studia łączę z pracą zawodową, dlatego zajęcia na uczelni mam w weekendy.</p>
+        <p data-i18n="about_p1">Tworzę aplikacje webowe oparte o REST API, JWT, Entity Framework Core i PostgreSQL. Mam doświadczenie w budowaniu pełnych projektów: od backendu, przez frontend, po wdrożenie.</p>
+        <p data-i18n="about_p2">Studia łączę z pracą zawodową, dlatego zajęcia na uczelni mam w weekendy.</p>
         <dl class="facts">
           <div>
             <dt data-i18n="fact_study_k">Studia</dt>
@@ -76,7 +80,35 @@
           </div>
           <div>
             <dt data-i18n="fact_work_k">Praca</dt>
-            <dd data-i18n="fact_work_v">Magazyn sklepu internetowego.</dd>
+            <dd data-i18n="fact_work_v">Dział realizacji wysyłek w sklepie internetowym: skanowanie, pakowanie, kompletacja zamówień.</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="block" id="technologie" aria-labelledby="technologie-h">
+      <h2 id="technologie-h" data-i18n="tech_h">Technologie</h2>
+      <div class="block__body">
+        <dl class="facts">
+          <div>
+            <dt>Backend</dt>
+            <dd>C#, .NET, ASP.NET Core, Entity Framework Core, REST API, JWT, ML.NET</dd>
+          </div>
+          <div>
+            <dt data-i18n="tech_db_k">Bazy danych</dt>
+            <dd>SQL, PostgreSQL</dd>
+          </div>
+          <div>
+            <dt>Frontend</dt>
+            <dd>React, JavaScript, HTML5, CSS, SCSS, Bootstrap, Next.js</dd>
+          </div>
+          <div>
+            <dt data-i18n="tech_tools_k">Narzędzia</dt>
+            <dd>Git, GitHub, Visual Studio, Render, Jira, Trello</dd>
+          </div>
+          <div>
+            <dt data-i18n="tech_methods_k">Metodyki</dt>
+            <dd>Agile, Scrum, Kanban</dd>
           </div>
         </dl>
       </div>
@@ -85,30 +117,34 @@
     <section class="block" id="projekty" aria-labelledby="projekty-h">
       <h2 id="projekty-h" data-i18n="projects_h">Projekty</h2>
       <div class="block__body block__body--wide">
-        <p data-i18n="projects_intro">Pierwsze projekty pojawią się tutaj wkrótce.</p>
+        <p data-i18n="projects_intro">Wybrane projekty. Kod pozostałych znajdziesz na GitHubie.</p>
 
         <!--
-          Jak dodać projekt: zamień jeden <li class="bay bay--empty"> na <li class="bay"> z kartą projektu.
+          Jak dodać projekt: dopisz kolejny <li class="bay"> z kartą projektu.
           Wzór karty jest w README.md.
         -->
         <ul class="rack">
-          <li class="bay bay--empty">
-            <div class="pallet">
-              <h3 data-i18n="slot_title">Projekt w przygotowaniu</h3>
-              <p data-i18n="slot_text">To miejsce zajmie kolejny projekt.</p>
-            </div>
+          <li class="bay">
+            <article class="project">
+              <h3 data-i18n="p1_t">Mini WMS project</h3>
+              <p class="project__meta" data-i18n="p1_d">paź 2025 – lut 2026</p>
+              <p data-i18n="p1_x">System do zarządzania magazynem: backend z CRUD, autoryzacją JWT i logiką magazynową, aplikacja w React i zaprojektowana przeze mnie baza PostgreSQL.</p>
+              <p class="project__tech">C#, .NET, REST API, PostgreSQL, React, Render</p>
+            </article>
           </li>
-          <li class="bay bay--empty">
-            <div class="pallet">
-              <h3 data-i18n="slot_title">Projekt w przygotowaniu</h3>
-              <p data-i18n="slot_text">To miejsce zajmie kolejny projekt.</p>
-            </div>
+          <li class="bay">
+            <article class="project">
+              <h3 data-i18n="p2_t">Analiza sentymentu komentarza</h3>
+              <p data-i18n="p2_x">Projekt w C# z użyciem ML.NET.</p>
+              <p class="project__tech">C#, ML.NET</p>
+            </article>
           </li>
-          <li class="bay bay--empty">
-            <div class="pallet">
-              <h3 data-i18n="slot_title">Projekt w przygotowaniu</h3>
-              <p data-i18n="slot_text">To miejsce zajmie kolejny projekt.</p>
-            </div>
+          <li class="bay">
+            <article class="project">
+              <h3 data-i18n="p3_t">Projekty frontendowe</h3>
+              <p data-i18n="p3_x">Age Calculator, Newsletter, Expenses chart component i formularz w Next.js.</p>
+              <p class="project__tech">React, JavaScript, SCSS, Bootstrap, Next.js</p>
+            </article>
           </li>
         </ul>
       </div>
@@ -117,8 +153,11 @@
     <section class="block" id="kontakt" aria-labelledby="kontakt-h">
       <h2 id="kontakt-h" data-i18n="contact_h">Kontakt</h2>
       <div class="block__body">
-        <p data-i18n="contact_p">Mój kod znajdziesz na GitHubie.</p>
-        <p><a class="big-link" href="https://github.com/mateu52" rel="noopener">github.com/mateu52</a></p>
+        <p data-i18n="contact_p">Znajdziesz mnie na LinkedInie, a mój kod na GitHubie.</p>
+        <ul class="links">
+          <li><a class="big-link" href="https://www.linkedin.com/in/mateusz-walter-3951471b6" rel="noopener">LinkedIn</a></li>
+          <li><a class="big-link" href="https://github.com/mateu52" rel="noopener">github.com/mateu52</a></li>
+        </ul>
       </div>
     </section>
   </main>

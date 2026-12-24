@@ -27,29 +27,23 @@ Numer semestru i informacje o pracy są w `index.html` (sekcja „O mnie”) i w
 
 ## Jak dodać projekt
 
-W `index.html` zamień jeden pusty slot:
-
-```html
-<li class="bay bay--empty">
-  <div class="pallet">…</div>
-</li>
-```
-
-na gotowy projekt:
+W `index.html`, wewnątrz listy `<ul class="rack">`, dopisz kolejny element:
 
 ```html
 <li class="bay">
   <article class="project">
     <h3>Nazwa projektu</h3>
+    <p class="project__meta">paź 2025 – lut 2026</p>
     <p>Jedno–dwa zdania: co robi i w czym jest napisany.</p>
+    <p class="project__tech">C#, .NET, PostgreSQL</p>
     <a href="https://github.com/mateu52/nazwa-repo" rel="noopener">Kod na GitHubie</a>
   </article>
 </li>
 ```
 
-Jeśli projektów jest więcej niż trzy, dopisz kolejne `<li class="bay">`. Kolejne półki ułożą się pod sobą.
+Kolejne półki układają się pod sobą na telefonie i obok siebie na komputerze (po trzy w rzędzie).
 
-Opis projektu po angielsku dodaj w `script.js`: nadaj elementom atrybuty `data-i18n="klucz"` i dopisz klucz w obu językach w obiekcie `dict`.
+Angielską wersję opisu dodaj w `script.js`: nadaj elementom atrybuty `data-i18n="klucz"` i dopisz klucz w obu językach w obiekcie `dict`.
 
 ## Fonty
 
