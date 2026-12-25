@@ -426,6 +426,17 @@ a {
   font-weight: 600;
 }
 
+.project .project__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1.1rem;
+  margin-top: 0.4rem;
+}
+
+.project__links a {
+  margin-top: 0.3rem;
+}
+
 @media (max-width: 52rem) {
   .rack {
     grid-template-columns: minmax(0, 1fr);
